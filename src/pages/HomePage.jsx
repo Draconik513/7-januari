@@ -21,7 +21,7 @@ const HomePage = ({ isIOS }) => {
         >
           <p className="text-lg text-pink-600 pt-4">Untuk yang tersayang</p>
           <h1 className="text-4xl font-extrabold bg-gradient-to-r from-pink-600 via-pink-400 to-purple-500 text-transparent bg-clip-text drop-shadow-md">
-            Shinta Rahma
+            Zey
           </h1>
         </motion.div>
 
@@ -46,7 +46,7 @@ const HomePage = ({ isIOS }) => {
               webkit-playsinline="true"
               x-webkit-airplay="allow"
               className="w-full h-full object-cover"
-              style={{ transform: 'translateZ(0)' }}
+              style={{ transform: "translateZ(0)" }}
             />
           </div>
         </motion.div>
@@ -60,16 +60,21 @@ const HomePage = ({ isIOS }) => {
           <h2 className="text-3xl font-bold text-pink-600">
             Selamat Ulang Tahun Sayang!
           </h2>
-          <p className="text-xl text-pink-600">🎉 19 Maret 2026 🎉</p>
+          <p className="text-xl text-pink-600">🎉 07 Januari 2025 🎉</p>
 
           <div className="mt-8 p-4 bg-white/80 backdrop-blur-sm rounded-lg max-w-md mx-auto border border-pink-200">
             <p className="text-pink-800 italic">
-              ""Untuk pacarku yang tercinta, di hari spesialmu ini aku ingin
-              mengucapkan... Terima kasih telah menjadi cahaya dalam hidupku.
-              Setiap detik bersamamu adalah anugerah.""
+              ​"Happy birthday to the my fav person who has become my safest
+              place and my favorite adventure. Looking back at everything we’ve
+              been through, I am so grateful for every laugh, every tear, and
+              every quiet moment we’ve shared. You have this incredible way of
+              making everything better just by being yourself. I hope this year
+              brings you all the joy and success you deserve, and I promise to
+              be right here cheering you on every step of the way. I love you
+              more than words can ever describe."
             </p>
             <p className="mt-4 text-right text-pink-600 font-medium">
-              - jayyyy
+              - Andy A
             </p>
           </div>
         </motion.div>
@@ -84,9 +89,7 @@ const HomePage = ({ isIOS }) => {
             whileHover={{ scale: isIOS ? 1 : 1.1 }}
             whileTap={{ scale: 0.9 }}
             onClick={() => navigate("/gift")}
-
             className="relative overflow-hidden bg-pink-500 text-white px-8 py-4 rounded-full shadow-lg text-xl font-bold"
-
           >
             <span className="button-text flex items-center">
               <span className="mr-2">🎁</span>

@@ -6,15 +6,18 @@ const SpecialWishes = ({ isIOS }) => {
   const [showHeart, setShowHeart] = useState(false);
 
   const wishes = `
-Sayangku 💖, hari ini adalah hari yang paling indah karena kamu lahir ke dunia. Aku berdoa semoga kamu selalu dalam lindungan Tuhan 🙏, diberi kesehatan, kekuatan, dan kebahagiaan tanpa akhir.
+My love, today is the most beautiful moment because it is the day you were born into this world. I pray that you are always under God’s protection, blessed with health, strength, and endless happiness.
 
-Aku tahu hidup tidak selalu mudah, tapi aku ingin kamu tahu bahwa kamu tidak pernah sendiri. Aku akan selalu ada untuk mendukungmu, menyemangatimu, dan menjadi tempatmu bersandar saat kamu lelah 🤍.
+​I know life isn't always easy, but I want you to know that you are never alone. I will always be here to support you, to cheer you on, and to be the shoulder you can lean on when you’re tired.
 
-Semoga setiap langkahmu penuh berkah, dan setiap impianmu perlahan menjadi kenyataan ✨. Kamu punya hati yang tulus, senyum yang menenangkan, dan jiwa yang cantik luar dalam. Dunia butuh lebih banyak orang sepertimu 🌷.
+​May every step you take be filled with blessings, and may your dreams come true, one by one. You have such a sincere heart, a soothing smile, and a soul that is beautiful inside and out. The world needs more people like you.
 
-Aku percaya sepenuhnya padamu. Kamu kuat, hebat, dan pantas mendapatkan yang terbaik 💪. Jangan pernah ragukan dirimu sendiri, karena kamu adalah cahaya dalam hidup banyak orang — termasuk hidupku 💞.
+​I want you to know that I believe in you completely. You are strong, you are amazing, and you deserve nothing but the best. Never doubt yourself, because you are a light in the lives of many—especially mine.
 
-Jika suatu hari kamu merasa ragu atau takut, ingatlah bahwa aku selalu mendoakanmu agar dikelilingi orang-orang baik, rezeki yang cukup, dan cinta yang tulus. Termasuk cintaku padamu ❤️.
+​If you ever feel doubtful or afraid, remember this prayer of mine: May you always be surrounded by kind people, abundant blessings, and sincere love from every direction. Including from me.
+
+​I love you, and I always will.
+
 
   `;
 
@@ -85,7 +88,7 @@ Jika suatu hari kamu merasa ragu atau takut, ingatlah bahwa aku selalu mendoakan
               >
                 <div className="text-[12rem] select-none text-center">❤️</div>
                 <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 text-white text-3xl font-bold drop-shadow-lg">
-                  Shinta Rahma 💖
+                  Zey 💖
                 </div>
                 <div className="text-white text-lg text-center mt-4">
                   My Heart Belongs to you, Honey🥹
