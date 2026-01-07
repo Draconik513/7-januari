@@ -14,7 +14,7 @@ const BirthdayCountdown = ({ isIOS }) => {
   const [replyMessage, setReplyMessage] = useState("");
   const navigate = useNavigate();
 
-  const targetDate = new Date("2026-03-19T00:00:00");
+  const targetDate = new Date("2026-01-07T00:00:00");
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -108,7 +108,7 @@ const BirthdayCountdown = ({ isIOS }) => {
 
         <div className="bg-white p-6 rounded-xl shadow-lg mb-8 border border-pink-100">
           <h3 className="text-xl font-semibold text-purple-600 mb-2">
-            📅 07 Januari 2025
+            📅 07 Januari 2026
           </h3>
           <p className="text-pink-600">
             December 21, 2025, the date when your smile lights up my day
